@@ -1,0 +1,147 @@
+/*------------------------------RESET CSS------------------------------*/
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+img {
+    width: 100%; 
+    max-width: 100%; 
+
+}
+/*------------------------------RESET CSS------------------------------*/
+
+
+
+
+/*------------------------------FLEX A------------------------------*/
+.flex-a {
+    /* border: 1px solid blue; */
+    padding: 48px 0px;
+    background-color: #FBFBFB;
+}
+
+.flex-a__block {
+    /* border: 1px solid green; */
+    max-width: 920px;
+    display: flex; /* Se activa para tener PARÁMETROS FLEX */
+    flex-flow: row wrap; /* DIRECCIÓN Y ENVOLTURA A LA VEZ: row (horizontal) su contendedor principal actua de forma horizontal. wrap se activa la envoltura (que si un elemento no cabe se pasa para abajo) */
+    padding: 16px;
+    gap: 48px;   
+    margin: 0 auto;   /* Para que contenido se quede centrado */
+    align-items: center; /* Para centran en el segundo eje */
+}
+
+.flex-a__block__image {
+    /* border: 1px solid palevioletred; */
+    flex: 1 1 300px; 
+}
+
+.flex-a__block__text {
+    /* border: 1px solid orange; */
+    flex: 1 1 300px; 
+    display: flex;
+    flex-flow: column nowrap;
+    padding: 16px;
+    gap: 16px;
+}
+/*------------------------------FLEX A------------------------------*/
+
+
+
+
+/*------------------------------FLEX B------------------------------*/
+.flex-b {
+    /* border: 1px solid rgb(18, 218, 18); */
+    padding: 48px 0px;
+    background-color: #FBFBFB;
+}
+
+
+.flex-b_block {
+    /* border: 1px solid rgb(18, 101, 202); */
+    max-width: 920px;
+    align-items: center;
+    display: flex;
+    flex-flow: row wrap;
+    padding: 16px;
+    margin: 0 auto;
+    gap: 16px;
+    flex: 1 1 250px;
+}
+
+
+.flex-b_block_content {
+    /* border: 1px solid rgb(165, 23, 132); */
+    display: flex;
+    flex-flow: column nowrap;
+    padding: 16px;
+    gap: 16px;
+    background-color: white;
+    flex: 1 1 250px;
+}
+
+p {
+    font-size: 15px;
+}
+
+h2 {
+    font-size: 32px;
+}
+
+h3 {
+    font-size: 25px;
+}
+
+h4 {
+    font-size: 19px;
+}
+/*------------------------------FLEX B------------------------------*/
+
+
+
+
+/*------------------------------FLEX C------------------------------*/
+
+.flex-c {
+    padding: 48px 0px;
+    background-color: #FBFBFB;
+
+}
+
+.flex-c_block {
+    padding: 16px;
+    gap: 32px;
+    max-width: 920px;
+    display: flex;
+    flex-flow: column wrap;
+    margin: 0 auto;
+    align-items: start;
+}
+
+.flex-b_content {
+    display: flex;
+    flex-flow: row wrap;
+    flex: 1 1 300px;
+    gap: 16px;
+    padding: 16px;
+}
+
+.flex-b_text {
+    flex: 1 1 300px;
+    display: flex;
+    flex-flow: row wrap;
+    padding: 16px;
+    gap: 16px;
+}
+
+a {
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    border-radius: 73px;
+    padding: 16px 32px;
+}
+/*------------------------------FLEX C------------------------------*/
